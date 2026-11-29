@@ -1,0 +1,8 @@
+id: proof-tag
+name: Proof tag
+on:
+  events: [pull_request_merged]
+  branches: [zest-retest-1129-2349-base]
+jobs:
+  proof-tag:
+    job_file: tag.yaml

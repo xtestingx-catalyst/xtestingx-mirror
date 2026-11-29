@@ -1,0 +1,10 @@
+id: proof-check
+name: Proof check
+status:
+  context: Reactorcide Jobs
+on:
+  events: [pull_request_opened, pull_request_updated]
+  branches: [zest-retest-1129-2349-base]
+jobs:
+  proof-check:
+    job_file: check.yaml
