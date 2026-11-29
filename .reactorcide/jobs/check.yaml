@@ -1,0 +1,8 @@
+name: proof-check
+job:
+  image: containers.catalystsquad.com/public/reactorcide/runnerbase:latest
+  command: "runnerlib run --job-command true"
+  working_dir: /job
+  timeout: 300
+environment:
+  DRILL_MODE: check
