@@ -4,7 +4,7 @@ status:
   context: Reactorcide Jobs
 on:
   events: [pull_request_merged]
-  branches: [zest-ci-1129-1850-base]
+  branches: [zest-ci-1129-1850-base, refs/heads/zest-ci-1129-1850-base]
 jobs:
   proof-tag:
     job_file: tag.yaml
