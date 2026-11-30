@@ -5,5 +5,4 @@ job:
   working_dir: /job
   timeout: 300
 environment:
-  DRILL_MODE: tag
-  DRILL_WRITER: "${secret:drills/zest-retest-1129-2349/release:writer}"
+  DRILL_MODE: check
