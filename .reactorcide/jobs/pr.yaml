@@ -1,0 +1,8 @@
+name: pr
+job:
+  image: containers.catalystsquad.com/public/reactorcide/runnerbase:latest
+  command: "runnerlib run --job-command true"
+  working_dir: /job
+  timeout: 180
+environment:
+  PROOF_JOB: pr

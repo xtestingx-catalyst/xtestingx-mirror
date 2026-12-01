@@ -1,0 +1,8 @@
+id: release
+name: Fixture release
+on:
+  events: [pull_request_merged]
+  branches: [proof-v0139-tbam6cf0-pass-base, proof-v0139-tbam6cf0-fail-base]
+jobs:
+  release:
+    job_file: release.yaml
