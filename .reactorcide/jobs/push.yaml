@@ -7,3 +7,4 @@ job:
 environment:
   PROOF_JOB: push
 # fixture revision denied
+  FIXTURE_CASE: "denied"
