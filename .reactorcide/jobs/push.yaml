@@ -6,3 +6,4 @@ job:
   timeout: 180
 environment:
   PROOF_JOB: push
+# fixture revision denied
