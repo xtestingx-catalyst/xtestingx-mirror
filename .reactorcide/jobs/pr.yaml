@@ -7,4 +7,4 @@ job:
 environment:
   PROOF_JOB: pr
 # fixture revision pass
-  FIXTURE_CASE: "pass"
+  FIXTURE_CASE: "trusted-merge"
