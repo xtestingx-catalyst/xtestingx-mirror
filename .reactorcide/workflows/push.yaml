@@ -1,0 +1,8 @@
+id: push
+name: Fixture push
+on:
+  events: [push]
+  branches: [proof-v0139-tbam6cf0-pass-base, proof-v0139-tbam6cf0-fail-base]
+jobs:
+  push:
+    job_file: push.yaml
