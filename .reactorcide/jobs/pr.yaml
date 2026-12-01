@@ -7,3 +7,4 @@ job:
 environment:
   PROOF_JOB: pr
 # fixture revision fail
+  FIXTURE_CASE: "fail"
